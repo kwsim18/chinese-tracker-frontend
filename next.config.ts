@@ -1,14 +1,7 @@
-import type { NextConfig } from "next";
-
-const nextConfig: NextConfig = {
-  logging: {
-    fetches: {
-      fullUrl: true,
-    },
-  },
-  experimental: {
-    allowedDevOrigins: ['192.168.0.182'],
-  },
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  // Keep any other standard properties you have here, like reactStrictMode
+  reactStrictMode: true,
 };
 
 export default nextConfig;
